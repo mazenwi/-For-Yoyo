@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Love Letter</title>
     <link rel="icon" type="image/jpg" href="/assets/icon.jpg">
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+    <link href="https://googleapis.com" rel="stylesheet">
 </head>
 <body>
     <div class="container">
@@ -20,7 +20,7 @@
             <div class="heart-seal">❤</div>
         </div>
         
-        <div class="music-card">
+        <div class="music-card" dir="ltr">
             <div class="song-info">
                 <img src="sss.jpeg" alt="Album Cover" class="album-cover">
                 <div class="song-details">
@@ -48,23 +48,29 @@
             <h2>What you mean to me</h2>
             <div class="gallery-grid">
                 <div class="gallery-item"><img src="Bubblegum.jpeg" alt="Memory 1"></div>
-            <div class="gallery-item"><img src="_ (1).jpeg" alt="Memory 2"></div>
+                <div class="gallery-item"><img src="_ (1).jpeg" alt="Memory 2"></div>
                 <div class="gallery-item"><img src="_.jpeg" alt="Memory 3"></div>
+            </div> <!-- تم إغلاق gallery-grid -->
+        </div> <!-- تم إغلاق memories-section -->
+    </div> <!-- تم إغلاق container -->
+
+    <!-- نافذة الرسالة المنبثقة -->
     <div class="modal-overlay">
         <div class="modal-letter">
             <button class="close-modal">×</button>
             <div class="letter">
-                <h1>TO YOYO</h1>
+                <h1 dir="ltr">TO YOYO</h1>
                 <div class="letter-content">
-                    <p style="text-align: justify;">قبل ما نخش في 2027</p>
-                    <p style="text-align: justify;">حبيت اقولك انك من الحاجات الحلوة الحصلتلي السنة دي بجد مهما عبرتلك قد ايه وجودك فارق معايا وانك اكتر حد بحب اتكلم معاه مش هتصدقي</p>
-                    <p style="text-align: justify;">بس اظن انتي عارفة انتي بنسبالي ايه كل العايز اقوله.</p>
-                    <p style="text-align: justify;">انتي افضل بنت عرفتها❤️‍🩹.</p>
-                    <p class="signature">With all my love,<br>Yoyo</p>
+                    <p>قبل ما نخش في 2027،</p>
+                    <p>حبيت أقولك إنك من أجمل الحاجات اللي حصلتلي السنة دي. بجد مهما عبرتلك قد إيه وجودك فارق معايا وإنك أكتر حد بحب أتكلم معاه مش هتصدقي.</p>
+                    <p>بس أظن إنتي عارفة إنتي بالنسبالي إيه، وكل اللي عايز أقوله:</p>
+                    <p>إنتي أفضل بنت عرفتها ❤️‍🩹.</p>
+                    <p class="signature" dir="ltr">With all my love,<br>Yoyo</p>
                 </div>
             </div>
         </div>
     </div>
+
     <script src="app.js"></script>
 </body>
 </html>
