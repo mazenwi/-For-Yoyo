@@ -1,4 +1,3 @@
-
 const audio = document.getElementById('audio');
 const playBtn = document.getElementById('playBtn');
 const prevBtn = document.getElementById('prevBtn');
@@ -27,6 +26,13 @@ if (envelope && modalOverlay && closeModal) {
 }
 
 if (audio && playBtn) {
+  // تجهيز بداية الأغنية من 3:22
+  audio.addEventListener('loadedmetadata', () => {
+    audio.currentTime = 202;
+    const duration = document.getElementById('duration');
+    if (duration) duration.textContent = formatTime(audio.duration);
+  }, { once: true });
+
   playBtn.addEventListener('click', async () => {
     if (audio.paused) {
       try {
@@ -54,13 +60,8 @@ if (audio && playBtn) {
     if (current) current.textContent = formatTime(audio.currentTime);
   });
 
-  audio.addEventListener('loadedmetadata', () => {
-    const duration = document.getElementById('duration');
-    if (duration) duration.textContent = formatTime(audio.duration);
-  });
-
-  if (prevBtn) prevBtn.addEventListener('click', () => audio.currentTime = 0);
-  if (nextBtn) nextBtn.addEventListener('click', () => audio.currentTime = 0);
+  if (prevBtn) prevBtn.addEventListener('click', () => audio.currentTime = 202);
+  if (nextBtn) nextBtn.addEventListener('click', () => audio.currentTime = 202);
 
   if (progressBar) {
     progressBar.addEventListener('click', (e) => {
